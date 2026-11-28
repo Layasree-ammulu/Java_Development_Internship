@@ -67,9 +67,11 @@ Run the client command in multiple terminals to connect multiple users to the sa
 
 **Output Screenshots:**
 
-![Chat Server Output](Task-1-Chat-Application/screenshots/chat-server-output.png)
+<img width="975" height="289" alt="image" src="https://github.com/user-attachments/assets/6cb28b36-3b7d-49fb-99ae-eaf7fbc9ceb0" />
+<img width="975" height="289" alt="image" src="https://github.com/user-attachments/assets/eee66a4c-22a5-45f1-866d-c2f7ff774d4c" />
 
-![Chat Client Output](Task-1-Chat-Application/screenshots/chat-client-output.png)
+
+<img width="975" height="169" alt="image" src="https://github.com/user-attachments/assets/f871e2ce-f6c0-451d-8267-1de7feb4b5a3" />
 
 ---
 
@@ -119,7 +121,7 @@ An active internet connection is required to retrieve exchange-rate information.
 
 **Output Screenshot:**
 
-![Currency Converter Output](Task-2-Currency-Converter/screenshots/currency-converter-output.png)
+<img width="971" height="367" alt="image" src="https://github.com/user-attachments/assets/ceb0f8e1-8a5f-438e-92b8-220d543466ae" />
 
 ---
 
@@ -163,9 +165,9 @@ java FileManager
 
 **Output Screenshots:**
 
-![File Manager Interface](Task-3-File-Manager/screenshots/file-manager-interface.png)
+<img width="975" height="613" alt="image" src="https://github.com/user-attachments/assets/d330a2b8-bdc4-4f27-8a34-72b83fbde816" />
 
-![File Manager File Operations](Task-3-File-Manager/screenshots/file-manager-operations.png)
+<img width="975" height="483" alt="image" src="https://github.com/user-attachments/assets/be14faf6-333e-4ee7-b020-274301e4d353" />
 
 ---
 
@@ -206,7 +208,7 @@ java MultiThreadApp
 
 **Output Screenshot:**
 
-![Multithreading Application Output](Task-4-Multithreading-Application/screenshots/multithreading-output.png)
+<img width="975" height="311" alt="image" src="https://github.com/user-attachments/assets/06ec69fa-7279-4f9d-aba1-1a350b552293" />
 
 ---
 
@@ -218,25 +220,15 @@ Level-3-Advanced/
 ├── Task-1-Chat-Application/
 │   ├── ChatServer.java
 │   ├── ChatClient.java
-│   └── screenshots/
-│       ├── chat-server-output.png
-│       └── chat-client-output.png
 │
 ├── Task-2-Currency-Converter/
 │   ├── CurrencyConverter.java
-│   └── screenshots/
-│       └── currency-converter-output.png
 │
 ├── Task-3-File-Manager/
 │   ├── FileManager.java
-│   └── screenshots/
-│       ├── file-manager-interface.png
-│       └── file-manager-operations.png
 │
 ├── Task-4-Multithreading-Application/
 │   ├── MultiThreadApp.java
-│   └── screenshots/
-│       └── multithreading-output.png
 │
 └── README.md
 ```
