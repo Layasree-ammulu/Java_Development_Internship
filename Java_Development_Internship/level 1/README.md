@@ -42,7 +42,7 @@ Developed a Java application that checks whether a given word or phrase is a pal
 
 **Output Screenshot:**
 
-![Palindrome Checker Output](Task-1-Palindrome-Checker/screenshots/palindrome-output.png)
+<img width="975" height="251" alt="image" src="https://github.com/user-attachments/assets/6e9f0021-e12a-470a-9ce5-b84784f0c22b" />
 
 ---
 
@@ -73,7 +73,7 @@ Developed a Java application that generates random passwords based on the length
 
 **Output Screenshot:**
 
-![Random Password Generator Output](Task-2-Random-Password-Generator/screenshots/password-generator-output.png)
+<img width="975" height="434" alt="image" src="https://github.com/user-attachments/assets/a57b6640-6172-4999-9c44-594245dfdc83" />
 
 ---
 
@@ -102,7 +102,7 @@ Developed a Java application that accepts multiple grades from the user, calcula
 
 **Output Screenshot:**
 
-![Student Grade Calculator Output](Task-3-Student-Grade-Calculator/screenshots/grade-calculator-output.png)
+<img width="975" height="218" alt="image" src="https://github.com/user-attachments/assets/d9a4df60-7773-4662-b4f7-7c685b19f1bb" />
 
 ---
 
@@ -141,7 +141,7 @@ Developed a Java application that converts temperatures between Celsius and Fahr
 
 **Output Screenshot:**
 
-![Temperature Converter Output](Task-4-Temperature-Converter/screenshots/temperature-converter-output.png)
+<img width="975" height="297" alt="image" src="https://github.com/user-attachments/assets/6ce00327-abca-4d7a-9760-68e04cb5ac76" />
 
 ---
 
@@ -152,23 +152,15 @@ Level-1-Basic/
 │
 ├── Task-1-Palindrome-Checker/
 │   ├── PalindromeChecker.java
-│   └── screenshots/
-│       └── palindrome-output.png
 │
 ├── Task-2-Random-Password-Generator/
 │   ├── RandomPasswordGenerator.java
-│   └── screenshots/
-│       └── password-generator-output.png
 │
 ├── Task-3-Student-Grade-Calculator/
 │   ├── StudentGradeCalculator.java
-│   └── screenshots/
-│       └── grade-calculator-output.png
 │
 ├── Task-4-Temperature-Converter/
 │   ├── TemperatureConverter.java
-│   └── screenshots/
-│       └── temperature-converter-output.png
 │
 └── README.md
 ```
