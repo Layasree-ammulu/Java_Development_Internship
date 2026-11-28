@@ -61,10 +61,12 @@ Each character's value is shifted by the specified key.
 **Output Screenshots:**
 
 #### Encryption Output
-![File Encryption Output](Task-1-File-Encrypt-Decrypt/screenshots/encryption-output.png)
+<img width="975" height="256" alt="image" src="https://github.com/user-attachments/assets/92cd6781-4ba9-478f-9f2a-3382f634c6a5" />
+<img width="975" height="353" alt="image" src="https://github.com/user-attachments/assets/8bdfb56f-982a-42a3-9aa4-628774e72ed0" />
 
 #### Decryption Output
-![File Decryption Output](Task-1-File-Encrypt-Decrypt/screenshots/decryption-output.png)
+<img width="975" height="251" alt="image" src="https://github.com/user-attachments/assets/bd9413b1-c5f5-4e1a-8fb9-94305faf62be" />
+<img width="975" height="332" alt="image" src="https://github.com/user-attachments/assets/319ab3de-162e-41f3-b3a0-54c215ed6298" />
 
 **Note:** This is a basic educational character-shifting technique, not secure modern encryption.
 
@@ -125,13 +127,13 @@ The application uses:
 **Output Screenshots:**
 
 #### Strong Password
-![Strong Password Output](Task-2-Password-Strength-Checker/screenshots/strong-password.png)
+<img width="370" height="133" alt="image" src="https://github.com/user-attachments/assets/7c7fe1d2-ed75-43a2-bb0f-f6afaa328cca" />
 
 #### Medium Password
-![Medium Password Output](Task-2-Password-Strength-Checker/screenshots/medium-password.png)
+<img width="371" height="125" alt="image" src="https://github.com/user-attachments/assets/56e1edc5-5f6e-4af6-aeb1-9af7f09308fd" />
 
 #### Weak Password
-![Weak Password Output](Task-2-Password-Strength-Checker/screenshots/weak-password.png)
+<img width="975" height="333" alt="image" src="https://github.com/user-attachments/assets/ae127979-12d5-4ed3-a9d1-c0c7ac57561e" />
 
 ---
 
@@ -186,13 +188,10 @@ A player wins by placing three matching symbols in any of the following directio
 **Output Screenshots:**
 
 #### Game Interface
-![Tic Tac Toe Game Interface](Task-3-Tic-Tac-Toe/screenshots/game-interface.png)
+<img width="400" height="460" alt="image" src="https://github.com/user-attachments/assets/55547b57-559e-4f55-b9aa-9cb557b7d3e3" />
 
 #### Winning Result
-![Tic Tac Toe Winning Result](Task-3-Tic-Tac-Toe/screenshots/game-result.png)
-
-#### Restarted Game
-![Tic Tac Toe Restarted Game](Task-3-Tic-Tac-Toe/screenshots/restarted-game.png)
+<img width="447" height="457" alt="image" src="https://github.com/user-attachments/assets/17682838-baca-4740-8a33-994f0efa7f9a" />
 
 ---
 
@@ -203,24 +202,12 @@ Level-2-Intermediate/
 │
 ├── Task-1-File-Encrypt-Decrypt/
 │   ├── FileEncryptDecrypt.java
-│   ├── screenshots/
-│   │   ├── encryption-output.png
-│   │   └── decryption-output.png
-│   └── sample-input.txt
 │
 ├── Task-2-Password-Strength-Checker/
 │   ├── PasswordStrengthChecker.java
-│   ├── screenshots/
-│   │   ├── strong-password.png
-│   │   ├── medium-password.png
-│   │   └── weak-password.png
 │
 ├── Task-3-Tic-Tac-Toe/
 │   ├── TicTacToeSwing.java
-│   └── screenshots/
-│       ├── game-interface.png
-│       ├── game-result.png
-│       └── restarted-game.png
 │
 └── README.md
 ```
